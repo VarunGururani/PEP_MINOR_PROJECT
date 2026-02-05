@@ -1,0 +1,21 @@
+#calculator{
+    border: 2px solid black;
+    width: 500px;
+    
+}
+
+#display{
+    margin: 20px;
+    width: 90%;
+    height: 30px;
+}
+#button{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.inside_button{
+    margin: 10px;
+    width: 120px;
+    height:50px;
+}
